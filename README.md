@@ -50,4 +50,4 @@ Reverse Resistance:
 RR = [(5.12 − 5.11) / (1.87 − 1.37)] × 10³ = 20 Ω
 Result
 Thus the Zener diode characteristics were studied.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0279b607-672b-40cb-aed4-a67f28b83ff7" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9ff0bbe4-5576-4854-a869-2cc6f40c64ee" />
